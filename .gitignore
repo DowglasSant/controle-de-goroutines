@@ -1,0 +1,28 @@
+# Binários
+controle-de-goroutines
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Arquivos de teste
+*.test
+*.out
+
+# Cache do módulo e build
+vendor/
+.cache/
+
+# Cobertura de testes
+coverage.html
+coverage.out
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
